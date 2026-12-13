@@ -1,0 +1,32 @@
+mode = "light"
+
+# Mac OS Aqua chrome, inked over with comic black.
+accent = "#0066cc"
+selection = "#b9d7f7"
+muted = "#7c7f8a"
+
+background = "#f2f3f5"
+dark_background = "#e4e6ea"
+darker_background = "#d2d5dc"
+lighter_background = "#ffffff"
+
+foreground = "#1e1f26"
+dark_foreground = "#5a5e6b"
+light_foreground = "#6b6f7b"
+bright_foreground = "#000000"
+
+red = "#c62828"
+yellow = "#a87400"
+orange = "#c75b12"
+green = "#2e7d32"
+cyan = "#0e7c86"
+blue = "#0066cc"
+magenta = "#c2185b"
+brown = "#8a5a2b"
+
+bright_red = "#e53935"
+bright_yellow = "#d4a017"
+bright_green = "#3fa34d"
+bright_cyan = "#12a5b0"
+bright_blue = "#007aff"
+bright_magenta = "#e0457b"
